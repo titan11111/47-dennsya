@@ -479,7 +479,7 @@ class SoundNovelGame {
 
     showTrueEnding(text) {
         // トゥルーエンディングの特別演出
-        this.storyText.innerHTML = text.replace(/\\n/g, '<br>');
+        this.storyText.innerHTML = text.replace(/\\n/g, '<br>') + '<br><br>ゲームクリア　2章へ続く';
         this.isShowingChoices = true;
         
         // 特別な選択肢を表示
